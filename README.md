@@ -1,5 +1,6 @@
 # 695-ET-Project-C
-N/A
+Group 4
+By: Alex Shields, Arshdeep Singh, Chad Ervin, Keshab Mondal
 
 # How To Run
 After both Kali and Metasploitable are on public network and running:
