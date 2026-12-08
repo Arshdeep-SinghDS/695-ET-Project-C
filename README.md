@@ -32,3 +32,5 @@ curl -i -d "username=student&password=ChadsPasswordUnencrypted!" http://10.0.9.3
 ```
 
 # Screenshots
+
+# Technical Documentation
