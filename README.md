@@ -32,6 +32,8 @@ curl -i -d "username=student&password=ChadsPasswordUnencrypted!" http://10.0.9.3
 ```
 
 # Screenshots
+So below is proof of it working step-by-step incase you aren't able to run it yourself.
 ![a](image1.png)
+This shows both Kali Linux and Metasploitable running.
 
 # Technical Documentation
