@@ -11,7 +11,7 @@ python3 -m http.server 8080 --bind 10.0.9.3 &
 server=$!
 trap 'kill "$server" 2>/dev/null' EXIT
 
-sudo python3 lab_mitm_payload.py \
+sudo python3 mitm.py \
 --target 10.0.9.4 \
 --gateway 10.0.9.1 \
 --interface eth0 \
@@ -29,3 +29,5 @@ Metasploitable command:
 ```bash
 curl -i -d "username=student&password=ChadsPasswordUnencrypted!" http://10.0.9.3:8080/login
 ```
+
+# Screenshots
