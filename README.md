@@ -36,4 +36,6 @@ So below is proof of it working step-by-step incase you aren't able to run it yo
 ![a](image1.png)
 This shows both Kali Linux and Metasploitable running.
 
+![a](image2.png)
+
 # Technical Documentation
