@@ -34,32 +34,32 @@ curl -i -d "username=student&password=ChadsPasswordUnencrypted!" http://10.0.9.3
 # Screenshots
 So below is proof of it working step-by-step incase you aren't able to run it yourself.
 
-![a]()
+![a](image1.png)
 This image shows both the virtual machines, Kali Linux and Metasploitable, running. It also shows their IP addresses which are used later.
 
-![a]()
+![a](image5.png)
 This shows the --help command when using mitm.py.
 
-![a]()
+![a](image7.png)
 This shows starting a dummy server that will act as an unencrypted website (HTTP not HTTPS) that can recieve user/pass login form credentials. Similar to the MITM spoof homework.
 
-![a]()
+![a](image9.png)
 On a second terminal, run the second command to target Metasploitable. You might have to change the IP addresses per machine.
 
-![a]()
+![a](image2.png)
 This shows Metasploitable, once infected/hijacked by the MITM attack, pinging firefox
 
-![a]()
+![a](image8.png)
 This shows basic details from the attacker's POV about what type of request they are sending. This part doesn't show login credentials yet, just proof it works.
 
-![a]()
+![a](image10.png)
 This shows metasploitable sending a curl request to send a username and password. Because the dummy site is a pure node and there aren't actual ways to handle that request, because it's outside the scope of this project, it shows an error.
 
-![a]()
+![a](image4.png)
 This shows the plaintext password/username! I highlighted it as well.
 
-![a]()
+![a](image3.png)
 This shows the ARP table on metasploitable before and after (check the echo statement in the screenshots!) being spoofed.
 
-![a]()
+![a](image6.png)
 This is proof of cleaning it up. This is what was used (just Ctrl C) to undo the spoofing/ARP poisoning as seen in the above screenshots.
