@@ -1,13 +1,9 @@
 #!/usr/bin/env python3
 ####### EXPLANATION: imports need for the CLI and execution
-import argparse
-import ipaddress
-import os
+import argparse, ipaddress, os, signal, sys, threading, time
 from pathlib import Path
-import signal
-import sys
-import threading
-import time
+
+# Any AI or AI assistance was documented inside the documentation report. (Typically Google AI summary overview in search results / Gemini)
 
 # group 4
 # alex shields, arshdeep singh, chad ervin, keshab mondal
