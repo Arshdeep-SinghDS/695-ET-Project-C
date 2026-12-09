@@ -30,6 +30,9 @@ def main():
     parser.add_argument("--enable-forwarding", action="store_true")
     args = parser.parse_args()
 
+    #NOTE
+    #LINUX restricts some networks ops needed for this program which is why it has to be run at root w/ privileges
+    
     try:
         # so this is complicated but its ipaddress work, i found the python docs very helpful for this usecase
         # https://docs.python.org/3/library/ipaddress.html
