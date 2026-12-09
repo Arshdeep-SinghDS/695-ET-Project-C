@@ -11,7 +11,9 @@ import time
 # group 4
 # alex shields, arshdeep singh, chad ervin, keshab mondal
 
+# the main fn
 def main():
+    # how this works: adds arguments to the cli and if theyre required or not. this is so you can run it straight from the terminal.
     parser = argparse.ArgumentParser(description="our mitm demo")
     parser.add_argument("--target", required=True)
     parser.add_argument("--gateway", required=True)
