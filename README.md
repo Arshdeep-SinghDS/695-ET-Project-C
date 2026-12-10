@@ -63,3 +63,6 @@ This shows the ARP table on metasploitable before and after (check the echo stat
 
 ![a](image6.png)
 This is proof of cleaning it up. This is what was used (just Ctrl C) to undo the spoofing/ARP poisoning as seen in the above screenshots.
+
+![a](fd82fbf6-1cce-4b9b-b76a-fd735d9f66b3.png.png)
+An extra screenshot that shows Kali serving a website, Metasploitable having it's ARP table spoofed, and sending plaintext credentials that are captured by the attacker, Kali.
